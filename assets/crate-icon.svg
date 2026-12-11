@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Crate">
+  <title>Crate</title>
+  <style>
+.m { transform-box: fill-box; transform-origin: 50% 80%; animation: hop 5.0s cubic-bezier(.2,.8,.2,1) infinite; }
+.box { opacity: 0; transform-box: fill-box; transform-origin: center; animation: box 5.0s cubic-bezier(.2,.8,.2,1) infinite; }
+.o, .i, .s { stroke-dasharray: 1; }
+.o { animation: o 5.0s infinite; } .i { animation: i 5.0s infinite; } .s { animation: s 5.0s infinite; }
+.all { animation: all 5.0s linear infinite; }
+.l { animation: l 5.0s cubic-bezier(.2,.8,.2,1) infinite; }
+.t { animation: t 5.0s cubic-bezier(.2,.8,.2,1) infinite; }
+@keyframes box {
+  0% { opacity: 0; transform: translateY(-9px) scale(.4) rotate(-90deg); }
+  6.30% { opacity: 1; transform: translateY(0) scale(1.08) rotate(8deg); }
+  9.40% { opacity: 1; transform: scale(1) rotate(0deg); }
+  18.00%, 100% { opacity: 0; transform: scale(.55); }
+}
+@keyframes o { 0%, 7.60% { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.4,0,.2,1); } 18.00%, 100% { stroke-dashoffset: 0; } }
+@keyframes i { 0%, 12.80% { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.4,0,.2,1); } 20.40%, 100% { stroke-dashoffset: 0; } }
+@keyframes s { 0%, 18.00% { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.2,.8,.2,1); } 23.20%, 100% { stroke-dashoffset: 0; } }
+@keyframes hop {
+  0%, 54.00% { transform: none; }
+  57.20% { transform: translateY(-2px) rotate(-8deg); }
+  60.40% { transform: translateY(0) rotate(4deg); }
+  64.40%, 100% { transform: none; }
+}
+@keyframes all { 0%, 89.00% { opacity: 1; } 97.00%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .m, .box, .o, .i, .s, .all, .l, .t { animation: none; } .o, .i, .s { stroke-dasharray: none; } }
+</style>
+  <defs>
+    <radialGradient id="glow" cx="20%" cy="0%" r="90%"><stop offset="0" stop-color="#3D5CFF" stop-opacity=".38"/><stop offset="1" stop-color="#3D5CFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="#111113"/>
+  <rect width="256" height="256" rx="58" fill="url(#glow)"/>
+  <g class="all"><g transform="translate(48 44) scale(8)"><g class="m">
+      <rect class="box" x="5" y="5" width="10" height="10" rx="1.6" fill="#3D5CFF"/>
+      <path class="o" pathLength="1" d="M3 6.5 10 3l7 3.5v7L10 17l-7-3.5v-7Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+      <path class="i" pathLength="1" d="M3 6.5 10 10l7-3.5M10 10v7" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+      <path class="s" pathLength="1" d="M6.5 4.75 13.5 8.25" stroke="#3D5CFF" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    </g></g></g>
+</svg>

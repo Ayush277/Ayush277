@@ -5,21 +5,23 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Ayush Kumar, CSE '27, SRM Chennai. Open for freelance.">
+  <img src="assets/header-light.svg" width="100%" alt="Ayush Kumar, CSE '27, SRM Chennai.">
 </picture>
 
-Software Engineer | AI/ML | Full-Stack Development | Samsung PRISM R&amp;D Intern | 2&times; Hackathon Winner | Flipkart GRiD 8.0 Finalist
+Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chitter | Samsung PRISM R&amp;D Intern | 2&times; Hackathon Winner | Flipkart GRiD 8.0 Finalist
 
 `100K+ records` `3 ML projects` `300+ DSA problems` `1596 LeetCode rating`
 
-> 🟢 **Open for freelance projects** · Design work, **$210** earned so far. [Contact me](mailto:prince908ayush@gmail.com?subject=Freelance%20project%20inquiry)
+<a href="https://crate-eight-phi.vercel.app/app/"><img src="assets/crate-banner.svg" width="100%" alt="Crate: everything in one workspace. New, free, no account."></a>
+
+<p align="center"><img src="assets/crate-icon.svg" width="28" align="absmiddle" alt=""> <b>New: Crate</b> · a free, local-first workspace for PDFs, docs, sheets and slides · <a href="https://crate-eight-phi.vercel.app/app/"><b>Try it free ↗</b></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/socials-dark.svg">
   <img src="assets/socials-light.svg" width="100%" alt="Socials">
 </picture>
 
-<a href="https://ayushkdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="https://github.com/Ayush277"><img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a> <a href="https://leetcode.com/u/Happy277/"><img src="https://img.shields.io/badge/LeetCode-18181b?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a> <a href="https://www.linkedin.com/in/ayushkumar277"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square" alt="LinkedIn"></a> <a href="mailto:prince908ayush@gmail.com"><img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a> <a href="https://ayushkdev.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-18181b?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"></a>
+<a href="https://crate-eight-phi.vercel.app/app/"><img src="https://img.shields.io/badge/Crate-New%20·%20Try%20free-2747D9?style=flat-square" alt="Crate"></a> <a href="https://ayushkdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="https://github.com/Ayush277"><img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a> <a href="https://leetcode.com/u/Happy277/"><img src="https://img.shields.io/badge/LeetCode-18181b?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a> <a href="https://www.linkedin.com/in/ayushkumar277"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square" alt="LinkedIn"></a> <a href="mailto:prince908ayush@gmail.com"><img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a> <a href="https://ayushkdev.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-18181b?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
@@ -39,6 +41,22 @@ Software Engineer | AI/ML | Full-Stack Development | Samsung PRISM R&amp;D Inter
 </picture>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://crate-eight-phi.vercel.app"><img src="assets/crate.png" width="100%" alt="Crate preview"></a>
+<br><img src="assets/crate-icon.svg" width="20" align="absmiddle" alt=""> <b>Crate</b> <sub>🆕</sub> · <sub>Local-first workspace for your files</sub>
+<br><sub>Open and edit PDFs, spreadsheets, documents and slides in one place. Free, no account, works offline.</sub>
+<br><br><sub><code>Next.js</code> <code>TypeScript</code> <code>Tauri</code> <code>SQLite</code></sub>
+<br><sub><a href="https://crate-eight-phi.vercel.app">Live ↗</a> · <a href="https://github.com/Ayush277/crate">Code ↗</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://chitter-five.vercel.app"><img src="assets/chitter.png" width="100%" alt="Chitter preview"></a>
+<br><b>Chitter</b> · <sub>Live subtitles for your calls</sub>
+<br><sub>Real-time translation, voice-over and AI meeting notes on macOS and Chrome. No bot joins your call.</sub>
+<br><br><sub><code>Swift</code> <code>JavaScript</code> <code>WebRTC</code> <code>WhisperKit</code></sub>
+<br><sub><a href="https://chitter-five.vercel.app">Live ↗</a> · <a href="https://github.com/Ayush277/chitter">Code ↗</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://coverflow-web-rose.vercel.app/"><img src="assets/coverflow.png" width="100%" alt="CoverFlow preview"></a>
@@ -64,11 +82,11 @@ Software Engineer | AI/ML | Full-Stack Development | Samsung PRISM R&amp;D Inter
 <br><sub><a href="https://github.com/Ayush277/nomi">Code ↗</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ayushkdev.vercel.app/projects/loopjob"><img src="assets/loopjob.png" width="100%" alt="LoopJob preview"></a>
-<br><b>LoopJob</b> · <sub>Never miss an opening</sub>
-<br><sub>An always-on agent that watches career portals, semantically matches jobs and emails new ones.</sub>
-<br><br><sub><code>Next.js</code> <code>FastAPI</code> <code>Celery</code> <code>Redis</code></sub>
-<br><sub><a href="https://ayushkdev.vercel.app/projects/loopjob">Details ↗</a></sub>
+<a href="https://github.com/Ayush277/Rate-Limiter"><img src="assets/rate-limiter.png" width="100%" alt="Rate Limiter preview"></a>
+<br><b>Rate Limiter</b> · <sub>Distributed API rate limiting</sub>
+<br><sub>Token-bucket and sliding-window limiting on Spring Boot and Redis.</sub>
+<br><br><sub><code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>Gradle</code></sub>
+<br><sub><a href="https://github.com/Ayush277/Rate-Limiter">Code ↗</a></sub>
 </td>
 </tr>
 </table>
@@ -112,6 +130,7 @@ Software Engineer | AI/ML | Full-Stack Development | Samsung PRISM R&amp;D Inter
 - 🏆 **2× Hackathon Winner:** 1st at IntelliHack SRM and AIR 3 at BITS Hyderabad. Top 50 at Smart India Hackathon 2024–25 and SDE Finalist at Flipkart GRiD 8.0.
 - 💻 **Competitive programming:** 300+ DSA problems, peak LeetCode contest rating 1596.
 - 📄 **Research:** Co-authored *Plant Stress Prediction using Residual BiLSTM with Temporal Attention and SHAP-Based Explainability AI*, accepted for presentation at CEEE 2026.
+- 🔀 **Open source:** Clipy Open-Source Contributor with 7 merged pull requests ([certificate](https://clipy.online/contributors/Ayush277)); 2 fixes merged into Mozark Optics; 6 pull requests open on NocoDB.
 - 👥 **President, NSCC SRM:** led a 100+ member technical community.
 - 🌐 **Google Developer Groups Lead, 2024–25:** drove technical events and developer activities.
 
@@ -122,12 +141,3 @@ Software Engineer | AI/ML | Full-Stack Development | Samsung PRISM R&amp;D Inter
 
 **SRM Institute of Science and Technology**<br>
 <sub>B.Tech, Computer Science and Engineering · 2023 – 2027 · CGPA 9.01 / 10</sub>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg">
-  <img src="assets/connect-light.svg" width="100%" alt="Connect with me">
-</picture>
-
-<p align="center">
-<a href="https://ayushkdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="https://github.com/Ayush277"><img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a> <a href="https://leetcode.com/u/Happy277/"><img src="https://img.shields.io/badge/LeetCode-18181b?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a> <a href="https://www.linkedin.com/in/ayushkumar277"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square" alt="LinkedIn"></a> <a href="mailto:prince908ayush@gmail.com"><img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a> <a href="https://ayushkdev.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-18181b?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"></a>
-</p>
