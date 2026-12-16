@@ -1,3 +1,5 @@
+<p align="right"><img src="https://ayushkdev.vercel.app/api/profile-views" height="40" alt="Profile views"></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
   <img src="assets/banner-light.jpg" width="100%" alt="">
