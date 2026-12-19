@@ -14,16 +14,16 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 
 `100K+ records` `3 ML projects` `300+ DSA problems` `1596 LeetCode rating`
 
-<a href="https://crate-eight-phi.vercel.app/app/"><img src="assets/crate-banner.svg" width="100%" alt="Crate: everything in one workspace. New, free, no account."></a>
+<a href="https://cratefiles.vercel.app/"><img src="assets/crate-banner.svg" width="100%" alt="Crate: everything in one workspace. Free, on the web and Mac."></a>
 
-<p align="center"><img src="assets/crate-icon.svg" width="28" align="absmiddle" alt=""> <b>New: Crate</b> · a free, local-first workspace for PDFs, docs, sheets and slides · <a href="https://crate-eight-phi.vercel.app/app/"><b>Try it free ↗</b></a></p>
+<p align="center"><img src="assets/crate-icon.svg" width="28" align="absmiddle" alt=""> <b>New: Crate for Mac</b> · a free, local-first workspace for PDFs, docs, sheets and slides · <a href="https://cratefiles.vercel.app/"><b>Open in browser ↗</b></a> · <a href="https://cratefiles.vercel.app/download/"><b>Download for Mac ↗</b></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/socials-dark.svg">
   <img src="assets/socials-light.svg" width="100%" alt="Socials">
 </picture>
 
-<a href="https://crate-eight-phi.vercel.app/app/"><img src="https://img.shields.io/badge/Crate-New%20·%20Try%20free-2747D9?style=flat-square" alt="Crate"></a> <a href="https://ayushkdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="https://github.com/Ayush277"><img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a> <a href="https://leetcode.com/u/Happy277/"><img src="https://img.shields.io/badge/LeetCode-18181b?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a> <a href="https://www.linkedin.com/in/ayushkumar277"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square" alt="LinkedIn"></a> <a href="mailto:prince908ayush@gmail.com"><img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a> <a href="https://ayushkdev.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-18181b?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"></a>
+<a href="https://cratefiles.vercel.app/"><img src="https://img.shields.io/badge/Crate-New%20·%20Try%20free-2747D9?style=flat-square" alt="Crate"></a> <a href="https://ayushkdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="https://github.com/Ayush277"><img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a> <a href="https://leetcode.com/u/Happy277/"><img src="https://img.shields.io/badge/LeetCode-18181b?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a> <a href="https://www.linkedin.com/in/ayushkumar277"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square" alt="LinkedIn"></a> <a href="mailto:prince908ayush@gmail.com"><img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a> <a href="https://ayushkdev.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-18181b?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
@@ -45,11 +45,11 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://crate-eight-phi.vercel.app"><img src="assets/crate.png" width="100%" alt="Crate preview"></a>
+<a href="https://cratefiles.vercel.app"><img src="assets/crate.png" width="100%" alt="Crate preview"></a>
 <br><img src="assets/crate-icon.svg" width="20" align="absmiddle" alt=""> <b>Crate</b> <sub>🆕</sub> · <sub>Local-first workspace for your files</sub>
-<br><sub>Open and edit PDFs, spreadsheets, documents and slides in one place. Free, no account, works offline.</sub>
+<br><sub>Open and edit PDFs, spreadsheets, documents and slides in one place. Free, on the web and as a Mac app; works offline.</sub>
 <br><br><sub><code>Next.js</code> <code>TypeScript</code> <code>Tauri</code> <code>SQLite</code></sub>
-<br><sub><a href="https://crate-eight-phi.vercel.app">Live ↗</a> · <a href="https://github.com/Ayush277/crate">Code ↗</a></sub>
+<br><sub><a href="https://cratefiles.vercel.app">Live ↗</a> · <a href="https://cratefiles.vercel.app/download/">Mac app ↗</a> · <a href="https://github.com/Ayush277/crate">Code ↗</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://chitter-five.vercel.app"><img src="assets/chitter.png" width="100%" alt="Chitter preview"></a>
