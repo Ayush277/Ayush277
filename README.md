@@ -12,7 +12,7 @@
 
 Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chitter | Samsung PRISM R&amp;D Intern | 2&times; Hackathon Winner | Flipkart GRiD 8.0 Finalist
 
-`100K+ records` `3 ML projects` `300+ DSA problems` `1596 LeetCode rating`
+`3M+ records` `3 ML projects` `300+ DSA problems` `1596 LeetCode rating`
 
 <a href="https://cratefiles.vercel.app/"><img src="assets/crate-banner.svg" width="100%" alt="Crate: everything in one workspace. Free, on the web and Mac."></a>
 
@@ -33,7 +33,7 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 **Samsung PRISM** · Research &amp; Development Intern<br>
 <sub>Mar 2025 – Aug 2025 · Bengaluru · Hybrid</sub>
 
-- Completed three machine learning projects, each with 100K+ records, from data preparation to evaluation.
+- Built backend services and ML pipelines for three business use cases, processing 3M+ records and cutting processing errors by 95%.
 - Compared Random Forest, XGBoost, CatBoost, Ridge and LightGBM across multiple use cases.
 - Built and tested end-to-end ML inference workflows.
 
@@ -70,7 +70,7 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 <td width="50%" valign="top">
 <a href="https://samsung-dashboard-worklet-8.vercel.app"><img src="assets/prism.png" width="100%" alt="AI Business Analytics Platform preview"></a>
 <br><b>AI Business Analytics Platform</b> · <sub>Decision intelligence</sub>
-<br><sub>Forecasting, risk assessment and dashboards across 100K+ records with sub-200ms REST APIs.</sub>
+<br><sub>Forecasting, risk assessment and dashboards across 3M+ records with sub-200ms REST APIs.</sub>
 <br><br><sub><code>Python</code> <code>ML</code> <code>REST APIs</code> <code>JavaScript</code></sub>
 <br><sub><a href="https://samsung-dashboard-worklet-8.vercel.app">Live ↗</a> · <a href="https://github.com/Ayush277/Samsung-Dashboard-worklet-8">Code ↗</a></sub>
 </td>
