@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Crate: everything in one workspace">
-  <title>Crate: everything in one workspace</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Crate: all your files in one app">
+  <title>Crate: all your files in one app</title>
   <style>
 .m { transform-box: fill-box; transform-origin: 50% 80%; animation: hop 5.0s cubic-bezier(.2,.8,.2,1) infinite; }
 .box { opacity: 0; transform-box: fill-box; transform-origin: center; animation: box 5.0s cubic-bezier(.2,.8,.2,1) infinite; }
@@ -48,6 +48,6 @@
       <path class="s" pathLength="1" d="M6.5 4.75 13.5 8.25" stroke="#3D5CFF" stroke-width="1.6" stroke-linecap="round" fill="none"/>
     </g></g>
     <text class="n" x="226" y="124"><tspan class="l0">C</tspan><tspan class="l1">r</tspan><tspan class="l2">a</tspan><tspan class="l3">t</tspan><tspan class="l4">e</tspan></text>
-    <text class="tg t" x="229" y="166">Everything in one workspace. Local-first, for web and macOS.</text>
+    <text class="tg t" x="229" y="166">All your files in one app, each in its own tab.</text>
   </g>
 </svg>
