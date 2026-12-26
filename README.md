@@ -116,18 +116,20 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 <td align="center" width="150"><a href="https://github.com/SigNoz/signoz/pull/14125"><img src="assets/oss/signoz.png" width="52" height="52" alt="SigNoz"></a><br><sub><b>SigNoz</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/makeplane/plane/pull/10858"><img src="assets/oss/plane.png" width="52" height="52" alt="Plane"></a><br><sub><b>Plane</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/Infisical/infisical/pull/10857"><img src="assets/oss/infisical.png" width="52" height="52" alt="Infisical"></a><br><sub><b>Infisical</b><br>1 open</sub></td>
-<td align="center" width="150"><a href="https://github.com/mantinedev/mantine/pull/9715"><img src="assets/oss/mantine.png" width="52" height="52" alt="Mantine"></a><br><sub><b>Mantine</b><br>1 open</sub></td>
 </tr>
 <tr>
+<td align="center" width="150"><a href="https://github.com/mantinedev/mantine/pull/9715"><img src="assets/oss/mantine.png" width="52" height="52" alt="Mantine"></a><br><sub><b>Mantine</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/typeorm/typeorm/pull/13229"><img src="assets/oss/typeorm.png" width="52" height="52" alt="TypeORM"></a><br><sub><b>TypeORM</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/unclecode/crawl4ai/pull/2843"><img src="assets/oss/crawl4ai.png" width="52" height="52" alt="Crawl4AI"></a><br><sub><b>Crawl4AI</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/docling-project/docling/pull/6317"><img src="assets/oss/docling.png" width="52" height="52" alt="Docling"></a><br><sub><b>Docling</b><br>1 open</sub></td>
-<td align="center" width="150"><a href="https://github.com/chakra-ui/zag/pull/3879"><img src="assets/oss/chakra-ui.png" width="52" height="52" alt="Chakra UI (Zag)"></a><br><sub><b>Chakra UI (Zag)</b><br>1 open</sub></td>
-<td align="center" width="150"><a href="https://github.com/cheeriojs/cheerio/pull/5947"><img src="assets/oss/cheerio.png" width="52" height="52" alt="Cheerio"></a><br><sub><b>Cheerio</b><br>1 open</sub></td>
 </tr>
 <tr>
+<td align="center" width="150"><a href="https://github.com/chakra-ui/zag/pull/3879"><img src="assets/oss/chakra-ui.png" width="52" height="52" alt="Chakra UI (Zag)"></a><br><sub><b>Chakra UI (Zag)</b><br>1 open</sub></td>
+<td align="center" width="150"><a href="https://github.com/cheeriojs/cheerio/pull/5947"><img src="assets/oss/cheerio.png" width="52" height="52" alt="Cheerio"></a><br><sub><b>Cheerio</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/TypeCellOS/BlockNote/pull/3598"><img src="assets/oss/blocknote.png" width="52" height="52" alt="BlockNote"></a><br><sub><b>BlockNote</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/umami-software/umami/pull/5006"><img src="assets/oss/umami.png" width="52" height="52" alt="Umami"></a><br><sub><b>Umami</b><br>1 open</sub></td>
+</tr>
+<tr>
 <td align="center" width="150"><a href="https://github.com/scalar/scalar/pull/11652"><img src="assets/oss/scalar.png" width="52" height="52" alt="Scalar"></a><br><sub><b>Scalar</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/getmaxun/maxun/pull/1362"><img src="assets/oss/maxun.png" width="52" height="52" alt="Maxun"></a><br><sub><b>Maxun</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/openstatusHQ/openstatus/pull/3326"><img src="assets/oss/openstatus.png" width="52" height="52" alt="openstatus"></a><br><sub><b>openstatus</b><br>1 open</sub></td>
