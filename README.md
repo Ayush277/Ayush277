@@ -62,10 +62,10 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 <tr>
 <td width="50%" valign="top">
 <a href="https://coverflow-web-rose.vercel.app/"><img src="assets/coverflow.png" width="100%" alt="CoverFlow preview"></a>
-<br><b>CoverFlow</b> · <sub>Card benefit activation</sub>
-<br><sub>Monitors card transactions, finds eligible protection benefits and turns receipts into claim-ready data with OCR + LLMs.</sub>
-<br><br><sub><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code></sub>
-<br><sub><a href="https://coverflow-web-rose.vercel.app/">Live ↗</a> · <a href="https://github.com/Ayush277/coverflow">Code ↗</a></sub>
+<br><b>CoverFlow</b> <sub>🆕</sub> · <sub>Know what's covered before it breaks</sub>
+<br><sub>Keeps the return date, warranty and card cover for what you buy, shows who should pay when it breaks, and writes the claim. Reads receipts on your device. Free, no account.</sub>
+<br><br><sub><code>Next.js</code> <code>TypeScript</code> <code>IndexedDB</code> <code>OCR</code></sub>
+<br><sub><a href="https://coverflow-web-rose.vercel.app/">Live ↗</a> · <a href="https://coverflow-web-rose.vercel.app/app?sample">Sample ↗</a> · <a href="https://github.com/Ayush277/coverflow">Code ↗</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://samsung-dashboard-worklet-8.vercel.app"><img src="assets/prism.png" width="100%" alt="AI Business Analytics Platform preview"></a>
