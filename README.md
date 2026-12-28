@@ -14,9 +14,9 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 
 `3M+ records` `3 ML projects` `300+ DSA problems` `1596 LeetCode rating`
 
-<a href="https://cratefiles.vercel.app/"><img src="assets/crate-banner.svg" width="100%" alt="Crate: all your files in one app, each in its own tab. Free, on the web and Mac."></a>
+<a href="https://cratefiles.vercel.app/"><img src="assets/crate-banner.svg" width="100%" alt="Crate: can't open the file they sent you? Open it here, free. On the web and Mac."></a>
 
-<p align="center"><img src="assets/crate-icon.svg" width="28" align="absmiddle" alt=""> <b>New: Crate 0.3</b> · open all your files in one app, send them from your phone, and let them name themselves · <a href="https://cratefiles.vercel.app/"><b>Open in browser ↗</b></a> · <a href="https://cratefiles.vercel.app/download/"><b>Download for Mac ↗</b></a></p>
+<p align="center"><img src="assets/crate-icon.svg" width="28" align="absmiddle" alt=""> <b>New in Crate</b> · a new website, eleven styles, and files that name and sort themselves · <a href="https://cratefiles.vercel.app/"><b>Open in browser ↗</b></a> · <a href="https://cratefiles.vercel.app/download/"><b>Download for Mac ↗</b></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/socials-dark.svg">
@@ -46,8 +46,8 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 <tr>
 <td width="50%" valign="top">
 <a href="https://cratefiles.vercel.app"><img src="assets/crate.png" width="100%" alt="Crate preview"></a>
-<br><img src="assets/crate-icon.svg" width="20" align="absmiddle" alt=""> <b>Crate</b> <sub>🆕</sub> · <sub>All your files in one app, in tabs</sub>
-<br><sub>Open and edit Excel, Word, PDF and PowerPoint files in tabs, with 16 everyday tools, phone-to-computer transfer, Google Drive sync and files that name themselves. Free, on the web and as a Mac app; works offline.</sub>
+<br><img src="assets/crate-icon.svg" width="20" align="absmiddle" alt=""> <b>Crate</b> <sub>🆕</sub> · <sub>Can't open the file they sent you? Open it here, free</sub>
+<br><sub>Open and edit Excel, Word, PDF and PowerPoint files in one app, each in its own tab. 18 everyday tools, eleven styles, phone-to-computer transfer, Google Drive sync, and files that name and sort themselves. Free, on the web and as a Mac app; works offline.</sub>
 <br><br><sub><code>Next.js</code> <code>TypeScript</code> <code>Tauri</code> <code>SQLite</code></sub>
 <br><sub><a href="https://cratefiles.vercel.app">Live ↗</a> · <a href="https://cratefiles.vercel.app/download/">Mac app ↗</a> · <a href="https://github.com/Ayush277/crate">Code ↗</a></sub>
 </td>
