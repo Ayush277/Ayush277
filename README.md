@@ -109,6 +109,7 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 </tr>
 <tr>
 <td align="center" width="150"><a href="https://github.com/Automattic/mongoose/pulls?q=is%3Apr+author%3AAyush277+is%3Amerged"><img src="assets/oss/mongoose.png" width="52" height="52" alt="Mongoose"></a><br><sub><b>Mongoose</b><br>1 merged</sub></td>
+<td align="center" width="150"><a href="https://github.com/mikro-orm/mikro-orm/pull/9062"><img src="assets/oss/mikro-orm.png" width="52" height="52" alt="MikroORM"></a><br><sub><b>MikroORM</b><br>1 merged (co-author)</sub></td>
 </tr>
 </table>
 
@@ -122,25 +123,24 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 <td align="center" width="150"><a href="https://github.com/sequelize/sequelize/pulls?q=is%3Apr+author%3AAyush277+is%3Aopen"><img src="assets/oss/sequelize.png" width="52" height="52" alt="Sequelize"></a><br><sub><b>Sequelize</b><br>2 open</sub></td>
 </tr>
 <tr>
-<td align="center" width="150"><a href="https://github.com/mikro-orm/mikro-orm/pulls?q=is%3Apr+author%3AAyush277+is%3Aopen"><img src="assets/oss/mikro-orm.png" width="52" height="52" alt="MikroORM"></a><br><sub><b>MikroORM</b><br>2 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/lingui/js-lingui/pulls?q=is%3Apr+author%3AAyush277+is%3Aopen"><img src="assets/oss/lingui.png" width="52" height="52" alt="Lingui"></a><br><sub><b>Lingui</b><br>3 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/SigNoz/signoz/pull/14125"><img src="assets/oss/signoz.png" width="52" height="52" alt="SigNoz"></a><br><sub><b>SigNoz</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/makeplane/plane/pull/10858"><img src="assets/oss/plane.png" width="52" height="52" alt="Plane"></a><br><sub><b>Plane</b><br>1 open</sub></td>
+<td align="center" width="150"><a href="https://github.com/Infisical/infisical/pull/10857"><img src="assets/oss/infisical.png" width="52" height="52" alt="Infisical"></a><br><sub><b>Infisical</b><br>1 open</sub></td>
 </tr>
 <tr>
-<td align="center" width="150"><a href="https://github.com/Infisical/infisical/pull/10857"><img src="assets/oss/infisical.png" width="52" height="52" alt="Infisical"></a><br><sub><b>Infisical</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/mantinedev/mantine/pull/9715"><img src="assets/oss/mantine.png" width="52" height="52" alt="Mantine"></a><br><sub><b>Mantine</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/typeorm/typeorm/pull/13229"><img src="assets/oss/typeorm.png" width="52" height="52" alt="TypeORM"></a><br><sub><b>TypeORM</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/unclecode/crawl4ai/pull/2843"><img src="assets/oss/crawl4ai.png" width="52" height="52" alt="Crawl4AI"></a><br><sub><b>Crawl4AI</b><br>1 open</sub></td>
+<td align="center" width="150"><a href="https://github.com/docling-project/docling/pull/6317"><img src="assets/oss/docling.png" width="52" height="52" alt="Docling"></a><br><sub><b>Docling</b><br>1 open</sub></td>
 </tr>
 <tr>
-<td align="center" width="150"><a href="https://github.com/docling-project/docling/pull/6317"><img src="assets/oss/docling.png" width="52" height="52" alt="Docling"></a><br><sub><b>Docling</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/cheeriojs/cheerio/pull/5947"><img src="assets/oss/cheerio.png" width="52" height="52" alt="Cheerio"></a><br><sub><b>Cheerio</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/TypeCellOS/BlockNote/pull/3598"><img src="assets/oss/blocknote.png" width="52" height="52" alt="BlockNote"></a><br><sub><b>BlockNote</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/umami-software/umami/pull/5006"><img src="assets/oss/umami.png" width="52" height="52" alt="Umami"></a><br><sub><b>Umami</b><br>1 open</sub></td>
+<td align="center" width="150"><a href="https://github.com/scalar/scalar/pull/11652"><img src="assets/oss/scalar.png" width="52" height="52" alt="Scalar"></a><br><sub><b>Scalar</b><br>1 open</sub></td>
 </tr>
 <tr>
-<td align="center" width="150"><a href="https://github.com/scalar/scalar/pull/11652"><img src="assets/oss/scalar.png" width="52" height="52" alt="Scalar"></a><br><sub><b>Scalar</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/getmaxun/maxun/pull/1362"><img src="assets/oss/maxun.png" width="52" height="52" alt="Maxun"></a><br><sub><b>Maxun</b><br>1 open</sub></td>
 <td align="center" width="150"><a href="https://github.com/openstatusHQ/openstatus/pull/3326"><img src="assets/oss/openstatus.png" width="52" height="52" alt="openstatus"></a><br><sub><b>openstatus</b><br>1 open</sub></td>
 </tr>
@@ -187,7 +187,7 @@ Software Engineer | AI/ML | Full-Stack Development | Builder of Crate &amp; Chit
 - 🏆 **2× Hackathon Winner:** 1st at IntelliHack SRM and AIR 3 at BITS Hyderabad. Top 50 at Smart India Hackathon 2024–25 and SDE Finalist at Flipkart GRiD 8.0.
 - 💻 **Competitive programming:** 300+ DSA problems, peak LeetCode contest rating 1596.
 - 📄 **Research:** Co-authored *Plant Stress Prediction using Residual BiLSTM with Temporal Attention and SHAP-Based Explainability AI*, accepted for presentation at CEEE 2026.
-- 🔀 **Open source:** Clipy Open-Source Contributor with 7 merged pull requests ([certificate](https://clipy.online/contributors/Ayush277)); 2 fixes merged into Mozark Optics, 1 each into Mongoose, Plunk and Chakra UI's Zag; more under review in 19 other projects.
+- 🔀 **Open source:** Clipy Open-Source Contributor with 7 merged pull requests ([certificate](https://clipy.online/contributors/Ayush277)); 2 fixes merged into Mozark Optics, 1 each into Mongoose, Plunk, Chakra UI's Zag and MikroORM (as co-author); more under review in 18 other projects.
 - 👥 **President, NSCC SRM:** led a 100+ member technical community.
 - 🌐 **Google Developer Groups Lead, 2024–25:** drove technical events and developer activities.
 
